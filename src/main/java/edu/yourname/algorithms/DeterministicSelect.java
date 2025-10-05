@@ -10,7 +10,7 @@ public class DeterministicSelect {
         return select(a, 0, a.length - 1, k);
     }
 
-    private static int select(int[] a, int l, int r, int k) {
+    public static int select(int[] a, int l, int r, int k) {
         Metrics.enter();
 
         if (l == r) {
